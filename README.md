@@ -1,0 +1,2 @@
+# Minesweeper
+Basic minesweepr game
